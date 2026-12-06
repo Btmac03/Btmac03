@@ -17,8 +17,22 @@ The purpose of this portfolio is to showcase my professional experience, academi
 ## Resume
 
 ## Professional IT Experience
+### Isaiah House
+
+- IT Manager | March 2025 – Present
+- IT Help Desk Technician | March 2024 – March 2025
+- Client Support | March 2023 – March 2024
 
 ## Education
+### Northern Kentucky University (NKU)
+- Bachelor of Science in Information Technology
+- Minor in Business Analytics
+- Expected Graduation: May 2027
+
+### Elizabethtown Community and Technical College (ECTC)
+- Associate of Applied Science in Computer & Information Technologies
+- Concentration: Network Technology and System Administration
+- Graduated: May 2025
 
 ## IT Projects
 
