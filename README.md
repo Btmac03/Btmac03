@@ -4,7 +4,7 @@
 Welcome to my professional and academic e-Portfolio!
 
 ## About Me
-##I am a highly motivated Information Technology Manager with a passion for technology, problem-solving, organization, and continuous learning.
+I am a highly motivated Information Technology Manager with a passion for technology, problem-solving, organization, and continuous learning.
 
 My professional journey has allowed me to progress from Client Support to IT Help Desk Technician and into IT Management. Throughout this journey, I have developed experience in healthcare IT, systems administration, cybersecurity, enterprise technology management, and leadership.
 
