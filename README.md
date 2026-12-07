@@ -72,34 +72,40 @@ Elizabethtown Community and Technical College (ECTC)
 
 
 ## Technical Skills
-IT Service Management (ITSM): NinjaOne Ticketing, Ticket Assignment and Prioritization, Incident Management, Escalation Management, Service Desk Operations
+- IT Service Management (ITSM): NinjaOne Ticketing, Ticket Assignment and Prioritization, Incident Management, Escalation Management, Service Desk Operations
 
-Cloud Administration: Microsoft 365, Microsoft Entra ID, Exchange Online, SharePoint, Teams, Azure, Dropbox Administration
+- Cloud Administration: Microsoft 365, Microsoft Entra ID, Exchange Online, SharePoint, Teams, Azure, Dropbox Administration
 Systems Administration: Active Directory, Group Policy (GPO), Windows Server, Ubuntu/Linux
 
-Cybersecurity: SentinelOne, BitLocker, 1Password Administration, Identity and Access Management (IAM)
+- Cybersecurity: SentinelOne, BitLocker, 1Password Administration, Identity and Access Management (IAM)
 Network Administration: Ubiquiti UniFi Networking, DHCP, DNS, TCP/IP, VPN, Network Troubleshooting
 
-Endpoint & Mobile Device Management: NinjaOne RMM, Hexnode UEM, Apple Business Manager (ABM), Patch Management, Device Deployment
+- Endpoint & Mobile Device Management: NinjaOne RMM, Hexnode UEM, Apple Business Manager (ABM), Patch Management, Device Deployment
 
-Healthcare IT & Compliance: HIPAA Compliance Support, Business Associate Agreement (BAA) Coordination, Secure Electronic Fax Administration
+- Healthcare IT & Compliance: HIPAA Compliance Support, Business Associate Agreement (BAA) Coordination, Secure Electronic Fax Administration
 
-Enterprise Application Administration: Adobe Admin Console, Documo, Software Licensing, Application Deployment, User Provisioning
+- Enterprise Application Administration: Adobe Admin Console, Documo, Software Licensing, Application Deployment, User Provisioning
 
-Physical Security & Surveillance: UniFi Access Control, Hikvision Camera Systems, Hik-Connect, Video Surveillance Management
+- Physical Security & Surveillance: UniFi Access Control, Hikvision Camera Systems, Hik-Connect, Video Surveillance Management
 Web Server Administration: Apache, NGINX, Docker, SSL/TLS
 
-Scripting & Automation: PowerShell, Python, Bash
+- Scripting & Automation: PowerShell, Python, Bash
 
-Telecommunications: RingCentral, VoIP, IP Phone Administration
+- Telecommunications: RingCentral, VoIP, IP Phone Administration
 
-IT Management: IT Project Management, Vendor Management, Technology Procurement, IT Policies and Procedures, Sage Purchase Order Management
+- IT Management: IT Project Management, Vendor Management, Technology Procurement, IT Policies and Procedures, Sage Purchase Order Management
 
-Employee Technology Support: New Hire IT Orientation, Employee Onboarding, Technology Training, Remote Workforce Support, Account Provisioning, Device Configuration
+- Employee Technology Support: New Hire IT Orientation, Employee Onboarding, Technology Training, Remote Workforce Support, Account Provisioning, Device Configuration
 
-IT Asset & Print Management: Savin Multifunction Printers, Managed Print Services (MPS), Equipment Contract Management, Meter Reporting, Consumable Management, Vendor Service Coordination
+- IT Asset & Print Management: Savin Multifunction Printers, Managed Print Services (MPS), Equipment Contract Management, Meter Reporting, Consumable Management, Vendor Service Coordination
 
-Virtualization & Disaster Recovery: Hyper-V, Azure Migrate, Azure Recovery Services, Azure File Sync, Backup Management(Azure Academic Lab Eperience)
+- Virtualization & Disaster Recovery: Hyper-V, Azure Migrate, Azure Recovery Services, Azure File Sync, Backup Management (Azure Academic Lab Experience)
 
 
 ## Contact Information and Professional Links
+
+- **Location:** Danville, Kentucky
+- **LinkedIn:** [Brett McCreary](https://www.linkedin.com/in/brett-mccreary-32033a150/)
+- **GitHub:** [Btmac03](https://github.com/Btmac03)
+
+- I welcome opportunities to connect with other IT professionals, expand my professional network, collaborate on technology projects, and continue learning.
