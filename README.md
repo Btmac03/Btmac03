@@ -43,6 +43,16 @@ The purpose of this portfolio is to showcase my professional experience, academi
 ### Internship Experience
 
 ## Certifications and Training
+Technical Certifications – TestOut
+•	Hybrid Server Pro: Core – April 2025
+•	Client Pro – July 2024
+•	PC Pro – December 2023
+Elizabethtown Community and Technical College (ECTC)
+•	Information Security Specialist — May 2025
+•	CIT Fundamentals — May 2025
+•	Security+ (ECTC)  — May 2024
+•	Computer Technician — May 2024
+
 
 ## Technical Skills
 IT Service Management (ITSM): NinjaOne Ticketing, Ticket Assignment and Prioritization, Incident Management, Escalation Management, Service Desk Operations
