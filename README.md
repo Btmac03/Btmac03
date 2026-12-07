@@ -105,7 +105,10 @@ Web Server Administration: Apache, NGINX, Docker, SSL/TLS
 ## Contact Information and Professional Links
 
 - **Location:** Danville, Kentucky
-- **LinkedIn:** [Brett McCreary](https://www.linkedin.com/in/brett-mccreary-32033a150/)
-- **GitHub:** [Btmac03](https://github.com/Btmac03)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brett-mccreary-32033a150/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Btmac03)
+
 
 - I welcome opportunities to connect with other IT professionals, expand my professional network, collaborate on technology projects, and continue learning.
