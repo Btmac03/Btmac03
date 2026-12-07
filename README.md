@@ -38,7 +38,22 @@ The purpose of this portfolio is to showcase my professional experience, academi
 
 ### Professional Projects
 
+Documo electronic fax implementation
+Enterprise technology administration
+IT service management
+Technology deployment
+Endpoint management
+Employee technology training
+
+
 ### Academic Projects
+
+Secure NGINX web server
+Apache web server
+Python security automation
+Azure hybrid infrastructure
+Mayo Clinic AI risk analysis
+Secure system rollout planning
 
 ### Internship Experience
 
