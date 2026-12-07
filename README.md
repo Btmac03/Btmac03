@@ -38,7 +38,7 @@ The purpose of this portfolio is to showcase my professional experience, academi
 
 ### Professional Projects
 
-Documo electronic fax implementation
+Electronic fax implementation
 Enterprise technology administration
 IT service management
 Technology deployment
